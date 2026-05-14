@@ -1,0 +1,10 @@
+body{
+    margin: 0;
+    background: black;
+    overflow: hidden;
+    touch-action: none;
+}
+canvas{
+    background: #111;
+    border: 3px solid white;
+}
